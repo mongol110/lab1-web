@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 1080px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  background-color: #fff;
+}
+
+/* Блоки */
+.header {
+  margin: 0;
+  padding: 60px 64px 40px;
+}
+
+.main {
+  margin: 0;
+  padding: 0 64px 40px;
+}
+
+.section {
+  margin: 0 0 40px;
+  padding: 0;
+}
+
+.footer {
+  margin: 0;
+  padding: 36px 38px;
+  background-color: black;
+  color: white;
+}
+
+.nav {
+  margin: 60px 0 0;
+  padding: 0;
+}
+
+/* Текст */
+h1 {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #000;
+}
+
+h2 {
+  margin: 30px 0 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+}
+
+p {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #000;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+/* Ссылки */
+a {
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #000;
+}
+
+a:hover {
+  color: #ff6b4a;
+}
+
+.nav a {
+  margin-right: 20px;
+}
+
+.footer a {
+  font-size: 22px;
+  color: white;
+}
+
+.footer a:hover {
+  color: #ff6b4a;
+}
+
+.footer p {
+  font-size: 22px;
+  color: white;
+}
+
+/* Изображение */
+.hero-img {
+  display: block;
+  width: 750px;
+  max-width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Таблица */
+.dishes {
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.dishes th,
+.dishes td {
+  padding: 12px 14px;
+  border: 1px solid #000;
+  font-size: 20px;
+  text-align: center;
+}
+
+.dishes th {
+  font-weight: 700;
+}
